@@ -1,0 +1,11 @@
+# Pasta de sessão do Playwright (Contém cookies e dados locais)
+insta_session/
+
+# Arquivos locais
+unfollow_final.txt
+following.json
+sugestoes_unfollow.txt
+
+# Python
+__pycache__/
+*.pyc
